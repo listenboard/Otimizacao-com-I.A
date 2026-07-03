@@ -1,0 +1,45 @@
+Otimização de Criação de Planilhas com IA — Controle de EPIs
+
+- Ferramentas utilizadas
+
+
+Claude (IA)
+Excel
+
+
+- Contexto do problema
+
+No dia a dia da área de segurança do trabalho, o controle de entrega de EPIs (Equipamentos de Proteção Individual) por colaborador costuma vir de registros em papel ou planilhas soltas, sem padrão definido. Montar do zero uma planilha organizada — com estrutura, colunas certas, fórmulas e formatação — normalmente toma bastante tempo, ainda mais quando os dados de origem estão bagunçados ou repetidos.
+
+- O que foi otimizado
+
+Usando o Claude, foi possível eliminar praticamente toda a etapa de estruturação da planilha: definição de colunas, fórmulas de contagem de pendências, formatação condicional e resumo gerencial. Como os dados de origem vinham de papéis físicos, a IA não conseguiu (e não deveria) alimentar a planilha sozinha com as informações reais dos colaboradores — mas isso representava só metade do trabalho. A outra metade, a de montagem e organização, foi resolvida quase inteiramente pela IA.
+
+Resultado: o processo completo (da identificação da lista até a planilha pronta) levou menos de 1h30, sendo que só a etapa de formatação manual, se feita do zero, normalmente já tomaria cerca de 1 hora.
+
+
+Passo 1 — Identificar o padrão real a partir de dados brutos
+
+Uma planilha antiga trazia uma lista longa de EPIs, repetida várias vezes por causa dos diversos colaboradores (ex: "bota", "luva", "óculos", "bota" de novo, "mangote"...). Na prática, existia um número pequeno de tipos distintos de EPI escondido atrás dessas repetições, mas eu não sabia exatamente quantos nem quais.
+
+
+""Estou anexando fotos de uma planilha com uma lista de EPIs. Cada colaborador aparece com os itens que precisa repor, então nomes como "luva" e "bota" se repetem várias vezes na lista bruta.
+Objetivo: Identificar o padrão real de tipos de EPI — ou seja, a lista consolidada e sem repetições dos itens distintos existentes, ignorando quantas vezes cada um aparece por colaborador.
+Formato de resposta: Lista numerada e enxuta, com nomes padronizados (ex: Luva, Colete, Óculos, Bota), sem duplicatas.""
+
+
+Passo 2 — Gerar a planilha estruturada
+
+Com a lista consolidada em mãos, o pedido foi direto: transformar aquilo em uma planilha pronta para uso, sem que eu precisasse montar nada manualmente.
+
+
+""Tenho uma lista consolidada de 10 tipos de EPI [colar a lista]. Preciso controlar quais colaboradores já receberam a atualização anual de cada item.
+Objetivo: Montar uma planilha em Excel pronta para eu apenas preencher as informações.
+
+Requisitos:
+
+Uma linha por colaborador e uma coluna por item de EPI
+Em cada célula, a data de entrega; em branco se ainda não foi entregue
+Fórmulas automáticas contando pendências por colaborador
+Um resumo com o total de pendências por item, para uso do técnico de segurança do trabalho
+Formato de resposta: Arquivo .xlsx pronto para uso, com fórmulas e formatação aplicadas.""
